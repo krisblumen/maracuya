@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="ga" cx="50%" cy="60%" r="60%">
+      <stop offset="0%" style="stop-color:#E9DFF1"/><stop offset="100%" style="stop-color:#F5F1EB"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#ga)"/>
+  <!-- Booth structure -->
+  <rect x="150" y="180" width="500" height="320" rx="10" fill="#FCFAF8" opacity=".9"/>
+  <rect x="150" y="180" width="500" height="10" rx="5" fill="#C89B4B" opacity=".7"/>
+  <rect x="150" y="490" width="500" height="10" rx="5" fill="#C89B4B" opacity=".5"/>
+  <!-- Booth back wall -->
+  <rect x="170" y="200" width="460" height="240" rx="6" fill="#3F245F" opacity=".85"/>
+  <!-- Pattern on wall -->
+  <circle cx="280" cy="320" r="60" fill="none" stroke="#C89B4B" stroke-width="1" opacity=".3"/>
+  <circle cx="400" cy="320" r="80" fill="none" stroke="#D8B97A" stroke-width="1" opacity=".25"/>
+  <circle cx="520" cy="320" r="60" fill="none" stroke="#C89B4B" stroke-width="1" opacity=".3"/>
+  <text x="400" y="310" font-family="Georgia,serif" font-size="24" fill="#C89B4B" text-anchor="middle" opacity=".9">MARACUYÁ</text>
+  <text x="400" y="335" font-family="Georgia,serif" font-size="12" fill="#D8B97A" text-anchor="middle" letter-spacing="5" opacity=".7">COLLECTIVE</text>
+  <!-- Counter -->
+  <rect x="250" y="440" width="300" height="50" rx="6" fill="#6D4B8E" opacity=".8"/>
+  <rect x="250" y="440" width="300" height="6" rx="3" fill="#C89B4B" opacity=".6"/>
+  <!-- Products on counter -->
+  <rect x="310" y="415" width="30" height="30" rx="3" fill="#B79ACF" opacity=".8"/>
+  <rect x="385" y="415" width="30" height="30" rx="3" fill="#D8B97A" opacity=".7"/>
+  <rect x="460" y="415" width="30" height="30" rx="3" fill="#B79ACF" opacity=".8"/>
+  <!-- People -->
+  <ellipse cx="210" cy="530" rx="20" ry="14" fill="#6D4B8E" opacity=".25"/>
+  <circle cx="210" cy="510" r="16" fill="#6D4B8E" opacity=".25"/>
+  <ellipse cx="590" cy="530" rx="20" ry="14" fill="#3F245F" opacity=".25"/>
+  <circle cx="590" cy="510" r="16" fill="#3F245F" opacity=".25"/>
+  <text x="400" y="585" font-family="Georgia,serif" font-size="14" fill="#3F245F" opacity=".4" text-anchor="middle">Activación de marca experiencial</text>
+</svg>
