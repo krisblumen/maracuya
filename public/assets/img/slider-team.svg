@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F1EB"/>
+      <stop offset="100%" style="stop-color:#E9DFF1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg3)"/>
+  <!-- Table -->
+  <rect x="100" y="460" width="1240" height="20" rx="4" fill="#C89B4B" opacity=".25"/>
+  <rect x="100" y="480" width="1240" height="300" rx="0" fill="#EDE8E0" opacity=".5"/>
+  <!-- Laptop screens on table -->
+  <rect x="200" y="280" width="300" height="190" rx="10" fill="#3F245F" opacity=".9"/>
+  <rect x="216" y="296" width="268" height="158" rx="6" fill="#2C1942"/>
+  <rect x="220" y="300" width="260" height="150" rx="4" fill="#4a2870" opacity=".6"/>
+  <!-- Charts on screen -->
+  <rect x="234" y="390" width="30" height="50" rx="2" fill="#C89B4B" opacity=".8"/>
+  <rect x="272" y="370" width="30" height="70" rx="2" fill="#D8B97A" opacity=".7"/>
+  <rect x="310" y="355" width="30" height="85" rx="2" fill="#C89B4B" opacity=".9"/>
+  <rect x="348" y="380" width="30" height="60" rx="2" fill="#B79ACF" opacity=".7"/>
+  <rect x="386" y="345" width="30" height="95" rx="2" fill="#C89B4B" opacity=".8"/>
+  <rect x="160" y="468" width="380" height="12" rx="6" fill="#5a3480" opacity=".4"/>
+  <!-- Second laptop -->
+  <rect x="870" y="280" width="300" height="190" rx="10" fill="#3F245F" opacity=".9"/>
+  <rect x="886" y="296" width="268" height="158" rx="6" fill="#2C1942"/>
+  <line x1="900" y1="330" x2="1140" y2="330" stroke="#C89B4B" stroke-width="1.5" opacity=".5"/>
+  <line x1="900" y1="355" x2="1100" y2="355" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <line x1="900" y1="375" x2="1120" y2="375" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <line x1="900" y1="395" x2="1090" y2="395" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <circle cx="920" cy="420" r="20" fill="#C89B4B" opacity=".3"/>
+  <circle cx="960" cy="420" r="20" fill="#D8B97A" opacity=".3"/>
+  <rect x="830" y="468" width="380" height="12" rx="6" fill="#5a3480" opacity=".4"/>
+  <!-- Papers/docs on table -->
+  <rect x="560" y="390" width="320" height="240" rx="6" fill="#FCFAF8" opacity=".9"/>
+  <line x1="580" y1="430" x2="860" y2="430" stroke="#3F245F" stroke-width="1.5" opacity=".4"/>
+  <line x1="580" y1="455" x2="840" y2="455" stroke="#5B5661" stroke-width="1" opacity=".3"/>
+  <line x1="580" y1="475" x2="860" y2="475" stroke="#5B5661" stroke-width="1" opacity=".3"/>
+  <line x1="580" y1="495" x2="820" y2="495" stroke="#5B5661" stroke-width="1" opacity=".3"/>
+  <rect x="580" y="520" width="80" height="80" rx="4" fill="#E9DFF1" opacity=".8"/>
+  <rect x="670" y="520" width="80" height="80" rx="4" fill="#B79ACF" opacity=".4"/>
+  <rect x="760" y="520" width="80" height="80" rx="4" fill="#C89B4B" opacity=".3"/>
+  <!-- People silhouettes seated -->
+  <ellipse cx="350" cy="490" rx="28" ry="20" fill="#6D4B8E" opacity=".3"/>
+  <circle cx="350" cy="460" r="22" fill="#6D4B8E" opacity=".3"/>
+  <ellipse cx="720" cy="490" rx="28" ry="20" fill="#3F245F" opacity=".3"/>
+  <circle cx="720" cy="460" r="22" fill="#3F245F" opacity=".3"/>
+  <ellipse cx="1090" cy="490" rx="28" ry="20" fill="#6D4B8E" opacity=".3"/>
+  <circle cx="1090" cy="460" r="22" fill="#6D4B8E" opacity=".3"/>
+  <!-- Gold leaf deco -->
+  <path d="M1320 60 Q1370 100 1360 160 Q1350 220 1400 200 Q1450 180 1440 120 Q1430 60 1380 40 Q1330 20 1320 60Z" fill="#C89B4B" opacity=".18"/>
+  <text x="720" y="860" font-family="Georgia, serif" font-size="18" fill="#3F245F" opacity=".4" text-anchor="middle">Reunión estratégica · Campaña de marca · Maracuyá Collective</text>
+</svg>

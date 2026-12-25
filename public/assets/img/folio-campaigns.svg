@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F5F1EB"/>
+  <!-- Monitor -->
+  <rect x="120" y="100" width="560" height="360" rx="14" fill="#3F245F" opacity=".95"/>
+  <rect x="138" y="118" width="524" height="324" rx="8" fill="#2C1942"/>
+  <!-- Dashboard UI -->
+  <rect x="155" y="135" width="160" height="290" rx="4" fill="#3F245F" opacity=".8"/>
+  <circle cx="235" cy="175" r="30" fill="#C89B4B" opacity=".3"/>
+  <circle cx="235" cy="175" r="20" fill="#C89B4B" opacity=".4"/>
+  <line x1="170" y1="230" x2="300" y2="230" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <line x1="170" y1="252" x2="290" y2="252" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <line x1="170" y1="270" x2="300" y2="270" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <line x1="170" y1="288" x2="280" y2="288" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <!-- Main chart area -->
+  <rect x="328" y="135" width="334" height="180" rx="4" fill="#3F245F" opacity=".6"/>
+  <!-- Bar chart -->
+  <rect x="348" y="230" width="28" height="68" rx="2" fill="#B79ACF" opacity=".7"/>
+  <rect x="390" y="200" width="28" height="98" rx="2" fill="#6D4B8E" opacity=".8"/>
+  <rect x="432" y="215" width="28" height="83" rx="2" fill="#C89B4B" opacity=".8"/>
+  <rect x="474" y="185" width="28" height="113" rx="2" fill="#6D4B8E" opacity=".8"/>
+  <rect x="516" y="195" width="28" height="103" rx="2" fill="#C89B4B" opacity=".9"/>
+  <rect x="558" y="170" width="28" height="128" rx="2" fill="#C89B4B" opacity=".9"/>
+  <!-- Metrics row -->
+  <rect x="328" y="328" width="105" height="80" rx="4" fill="#3F245F" opacity=".7"/>
+  <text x="380" y="372" font-family="Georgia,serif" font-size="22" fill="#C89B4B" text-anchor="middle" opacity=".9">+68%</text>
+  <rect x="444" y="328" width="105" height="80" rx="4" fill="#3F245F" opacity=".7"/>
+  <text x="496" y="372" font-family="Georgia,serif" font-size="22" fill="#D8B97A" text-anchor="middle" opacity=".9">4.2x</text>
+  <rect x="560" y="328" width="100" height="80" rx="4" fill="#3F245F" opacity=".7"/>
+  <text x="610" y="372" font-family="Georgia,serif" font-size="22" fill="#C89B4B" text-anchor="middle" opacity=".9">92%</text>
+  <!-- Stand -->
+  <rect x="350" y="460" width="100" height="12" rx="6" fill="#5a3480" opacity=".6"/>
+  <rect x="370" y="472" width="60" height="40" rx="2" fill="#4a2870" opacity=".5"/>
+  <text x="400" y="560" font-family="Georgia,serif" font-size="14" fill="#3F245F" opacity=".4" text-anchor="middle">Campañas 360° y estrategia digital</text>
+</svg>

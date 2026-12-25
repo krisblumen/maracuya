@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F5F1EB"/>
+  <rect x="0" y="460" width="800" height="140" fill="#EDE8E0"/>
+  <!-- Display stand -->
+  <rect x="260" y="160" width="280" height="340" rx="8" fill="#FCFAF8" opacity=".95"/>
+  <rect x="260" y="160" width="280" height="8" rx="4" fill="#C89B4B" opacity=".8"/>
+  <rect x="280" y="185" width="240" height="160" rx="4" fill="#3F245F" opacity=".9"/>
+  <text x="400" y="278" font-family="Georgia,serif" font-size="20" fill="#C89B4B" text-anchor="middle" opacity=".9">MARACUYÁ</text>
+  <text x="400" y="300" font-family="Georgia,serif" font-size="11" fill="#D8B97A" text-anchor="middle" letter-spacing="4" opacity=".8">COLLECTIVE</text>
+  <!-- Product shelf -->
+  <rect x="290" y="360" width="60" height="80" rx="4" fill="#B79ACF" opacity=".6"/>
+  <rect x="370" y="350" width="60" height="90" rx="4" fill="#6D4B8E" opacity=".7"/>
+  <rect x="450" y="360" width="60" height="80" rx="4" fill="#B79ACF" opacity=".6"/>
+  <!-- Gold line -->
+  <line x1="260" y1="360" x2="540" y2="360" stroke="#C89B4B" stroke-width="1.5" opacity=".5"/>
+  <!-- Side panels -->
+  <rect x="100" y="200" width="140" height="280" rx="6" fill="#E9DFF1" opacity=".7"/>
+  <rect x="560" y="200" width="140" height="280" rx="6" fill="#E9DFF1" opacity=".7"/>
+  <!-- Stand base -->
+  <rect x="340" y="500" width="120" height="16" rx="4" fill="#C89B4B" opacity=".4"/>
+  <text x="400" y="580" font-family="Georgia,serif" font-size="14" fill="#3F245F" opacity=".4" text-anchor="middle">Producción de display premium</text>
+</svg>

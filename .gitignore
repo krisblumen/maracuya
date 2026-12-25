@@ -1,0 +1,21 @@
+# dependencies & build output
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets (never commit)
+public/config.php
+.env*
+
+# diagnostics / local artifacts
+public/diag.php
+MaracuyaWEB/
+files/
+*.zip
+
+# tooling / OS
+.claude/
+.atl/
+.DS_Store

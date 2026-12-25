@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F1EB"/>
+      <stop offset="100%" style="stop-color:#E9DFF1"/>
+    </linearGradient>
+    <radialGradient id="blob1" cx="30%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#B79ACF;stop-opacity:.5"/>
+      <stop offset="100%" style="stop-color:#E9DFF1;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg1)"/>
+  <rect width="1440" height="900" fill="url(#blob1)"/>
+  <!-- Desk surface -->
+  <rect x="120" y="520" width="1200" height="340" rx="12" fill="#EDE8E0" opacity=".9"/>
+  <!-- Laptop -->
+  <rect x="500" y="300" width="440" height="280" rx="14" fill="#3F245F" opacity=".9"/>
+  <rect x="516" y="316" width="408" height="240" rx="8" fill="#2C1942"/>
+  <rect x="460" y="578" width="520" height="14" rx="7" fill="#4a3569"/>
+  <!-- Screen glow -->
+  <rect x="530" y="326" width="380" height="220" rx="6" fill="#6D4B8E" opacity=".4"/>
+  <line x1="560" y1="380" x2="880" y2="380" stroke="#C89B4B" stroke-width="1.5" opacity=".6"/>
+  <line x1="560" y1="410" x2="800" y2="410" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <line x1="560" y1="430" x2="820" y2="430" stroke="#D8B97A" stroke-width="1" opacity=".4"/>
+  <!-- Moodboard left -->
+  <rect x="130" y="200" width="300" height="350" rx="10" fill="#fff" opacity=".85"/>
+  <rect x="148" y="218" width="264" height="140" rx="6" fill="#B79ACF" opacity=".6"/>
+  <rect x="148" y="370" width="120" height="80" rx="4" fill="#E9DFF1"/>
+  <rect x="278" y="370" width="134" height="80" rx="4" fill="#D8B97A" opacity=".5"/>
+  <line x1="148" y1="468" x2="390" y2="468" stroke="#C89B4B" stroke-width="1" opacity=".5"/>
+  <line x1="148" y1="480" x2="340" y2="480" stroke="#5B5661" stroke-width="1" opacity=".3"/>
+  <!-- Notebook -->
+  <rect x="1000" y="340" width="220" height="280" rx="8" fill="#FCFAF8" opacity=".9"/>
+  <line x1="1020" y1="390" x2="1200" y2="390" stroke="#C89B4B" stroke-width="1" opacity=".4"/>
+  <line x1="1020" y1="415" x2="1190" y2="415" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <line x1="1020" y1="435" x2="1200" y2="435" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <line x1="1020" y1="455" x2="1170" y2="455" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <line x1="1020" y1="475" x2="1195" y2="475" stroke="#5B5661" stroke-width=".8" opacity=".3"/>
+  <!-- Coffee cup -->
+  <ellipse cx="950" cy="560" rx="38" ry="14" fill="#8B6914" opacity=".7"/>
+  <rect x="912" y="540" width="76" height="56" rx="8" fill="#A07820" opacity=".7"/>
+  <path d="M988 552 Q1012 552 1012 568 Q1012 584 988 584" stroke="#8B6914" stroke-width="3" fill="none"/>
+  <!-- Color swatches -->
+  <rect x="140" y="590" width="36" height="36" rx="4" fill="#3F245F"/>
+  <rect x="184" y="590" width="36" height="36" rx="4" fill="#C89B4B"/>
+  <rect x="228" y="590" width="36" height="36" rx="4" fill="#B79ACF"/>
+  <rect x="272" y="590" width="36" height="36" rx="4" fill="#F5F1EB"/>
+  <!-- Golden leaf decorations -->
+  <path d="M1280 100 Q1310 130 1300 170 Q1290 210 1320 200 Q1350 190 1360 150 Q1370 110 1340 90 Q1310 70 1280 100Z" fill="#C89B4B" opacity=".25"/>
+  <path d="M80 680 Q110 650 150 660 Q190 670 180 700 Q170 730 140 740 Q110 750 90 720 Q70 690 80 680Z" fill="#B79ACF" opacity=".3"/>
+  <!-- Flowers subtle -->
+  <circle cx="450" cy="520" r="18" fill="#E9DFF1" opacity=".6"/>
+  <circle cx="450" cy="502" r="8" fill="#B79ACF" opacity=".5"/>
+  <circle cx="432" cy="514" r="8" fill="#B79ACF" opacity=".5"/>
+  <circle cx="468" cy="514" r="8" fill="#B79ACF" opacity=".5"/>
+  <!-- Placeholder text -->
+  <text x="720" y="860" font-family="Georgia, serif" font-size="18" fill="#3F245F" opacity=".4" text-anchor="middle">Mesa creativa de estrategia · Maracuyá Collective</text>
+</svg>
